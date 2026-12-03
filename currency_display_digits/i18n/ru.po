@@ -1,0 +1,58 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* currency_display_digits
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 06:56+0000\n"
+"PO-Revision-Date: 2026-12-03 06:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__screen_amount_format
+msgid "Amounts on Screen"
+msgstr "Суммы на экране"
+
+#. module: currency_display_digits
+#: model:ir.model.fields.selection,name:currency_display_digits.selection__res_currency__screen_amount_format__accounting
+msgid "As in accounting"
+msgstr "Как в учёте"
+
+#. module: currency_display_digits
+#: model:ir.model,name:currency_display_digits.model_res_currency
+msgid "Currency"
+msgstr "Валюта"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,help:currency_display_digits.field_res_currency__screen_amount_format
+msgid ""
+"How amounts of this currency show on screen. Without decimals: rounded to "
+"whole units (100.50 shows as 101). Accounting keeps the currency's own "
+"precision; printed documents are not affected."
+msgstr ""
+"Как показывать суммы этой валюты на экране. Без дробной части — округлёнными"
+" до целых (100,50 покажется как 101). Учёт ведётся с собственной точностью "
+"валюты; печатные документы не меняются."
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__id
+msgid "ID"
+msgstr "ID"
+
+#. module: currency_display_digits
+#: model:ir.model.fields.selection,name:currency_display_digits.selection__res_currency__screen_amount_format__no_decimals
+msgid "Without decimals"
+msgstr "Без дробной части"

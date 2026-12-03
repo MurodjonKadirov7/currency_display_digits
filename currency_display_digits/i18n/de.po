@@ -1,0 +1,59 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* currency_display_digits
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 06:56+0000\n"
+"PO-Revision-Date: 2026-12-03 06:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__screen_amount_format
+msgid "Amounts on Screen"
+msgstr "Beträge am Bildschirm"
+
+#. module: currency_display_digits
+#: model:ir.model.fields.selection,name:currency_display_digits.selection__res_currency__screen_amount_format__accounting
+msgid "As in accounting"
+msgstr "Wie in der Buchhaltung"
+
+#. module: currency_display_digits
+#: model:ir.model,name:currency_display_digits.model_res_currency
+msgid "Currency"
+msgstr "Währung"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: currency_display_digits
+#: model:ir.model.fields,help:currency_display_digits.field_res_currency__screen_amount_format
+msgid ""
+"How amounts of this currency show on screen. Without decimals: rounded to "
+"whole units (100.50 shows as 101). Accounting keeps the currency's own "
+"precision; printed documents are not affected."
+msgstr ""
+"Wie Beträge dieser Währung am Bildschirm erscheinen. Ohne Nachkommastellen: "
+"auf ganze Einheiten gerundet (100,50 wird als 101 angezeigt). Die "
+"Buchhaltung behält die Genauigkeit der Währung; gedruckte Dokumente bleiben "
+"unverändert."
+
+#. module: currency_display_digits
+#: model:ir.model.fields,field_description:currency_display_digits.field_res_currency__id
+msgid "ID"
+msgstr "ID"
+
+#. module: currency_display_digits
+#: model:ir.model.fields.selection,name:currency_display_digits.selection__res_currency__screen_amount_format__no_decimals
+msgid "Without decimals"
+msgstr "Ohne Nachkommastellen"

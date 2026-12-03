@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Next to the symbol position: the core "Price Accuracy" group is
+         only visible in developer mode, and this field is needed without. -->
+    <record id="view_currency_form_display_digits" model="ir.ui.view">
+        <field name="name">res.currency.form.display.digits</field>
+        <field name="model">res.currency</field>
+        <field name="inherit_id" ref="base.view_currency_form"/>
+        <field name="arch" type="xml">
+            <field name="position" position="after">
+                <field name="screen_amount_format"/>
+            </field>
+        </field>
+    </record>
+</odoo>
