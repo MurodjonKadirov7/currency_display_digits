@@ -1,8 +1,8 @@
 # Copyright todoo.uz. License LGPL-3.
 {
     'name': 'Currency Decimal Places on Screen',
-    # 19.0.2.0.0: Odoo Apps edition (store page, icon, translations).
-    'version': '19.0.2.0.0',
+    # 20.0.2.0.0: Odoo 20 port.
+    'version': '20.0.2.0.0',
     'category': 'Accounting/Accounting',
     'summary': 'Show the amounts of a currency without decimals on screen, '
                'while accounting keeps its full precision',

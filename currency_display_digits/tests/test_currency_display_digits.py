@@ -39,3 +39,10 @@ class TestCurrencyDisplayDigits(TransactionCase):
         self.assertEqual(
             text, lang.format('%.0f', 72069901, grouping=True)
             + '\N{NO-BREAK SPACE}T')
+
+    def test_field_shown_without_developer_mode(self):
+        # Without a request, developer-mode (base.group_no_one) nodes are
+        # dropped from the arch (base/models/ir_ui_view.py, group_no_one).
+        arch = self.env['res.currency'].get_views(
+            [(False, 'form')])['views']['form']['arch']
+        self.assertIn('name="screen_amount_format"', arch)

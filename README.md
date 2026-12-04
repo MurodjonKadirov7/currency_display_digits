@@ -1,6 +1,6 @@
 # Currency Decimal Places on Screen
 
-A free Odoo 19 module: show the amounts of a currency without decimals on
+A free Odoo 20 module: show the amounts of a currency without decimals on
 screen, while accounting keeps computing with the currency's full precision.
 
 ![Currency Decimal Places on Screen](currency_display_digits/static/description/banner.png)
@@ -11,9 +11,15 @@ accounting* or *Without decimals*. Without decimals, 72,069,900.53 shows as
 72,069,901 in forms, lists and totals, while journal items, taxes and
 payments keep every cent. Printed documents are not affected.
 
-- Odoo 19 Community and Enterprise; depends on `base` and `web`.
+- Odoo 20 Community and Enterprise; depends on `base` and `web`.
 - Translations: English, Russian, Uzbek, German, Spanish, French, Italian,
   Portuguese (Brazil), Turkish, Polish, Arabic, Chinese (Simplified).
+
+## Branches
+
+- `18.0` - Odoo 18 module
+- `19.0` - Odoo 19 module
+- `20.0` - Odoo 20 module
 
 ## Installation
 
