@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <!-- Next to the symbol position: the core "Price Accuracy" group is
-         only visible in developer mode, and this field is needed without. -->
+    <!-- 18.0: Symbol Position sits in the developer-mode group of the core
+         form (base/views/res_currency_views.xml:154-162), so the field goes
+         under the currency labels, visible without developer mode. -->
     <record id="view_currency_form_display_digits" model="ir.ui.view">
         <field name="name">res.currency.form.display.digits</field>
         <field name="model">res.currency</field>
         <field name="inherit_id" ref="base.view_currency_form"/>
         <field name="arch" type="xml">
-            <field name="position" position="after">
+            <field name="currency_subunit_label" position="after">
                 <field name="screen_amount_format"/>
             </field>
         </field>

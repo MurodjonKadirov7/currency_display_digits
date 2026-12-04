@@ -43,5 +43,5 @@ What changes and what does not
 Requirements
 ============
 
-* Odoo 19, Community or Enterprise.
+* Odoo 18, Community or Enterprise.
 * Depends on ``base`` and ``web``.

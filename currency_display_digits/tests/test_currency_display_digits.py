@@ -13,7 +13,8 @@ class TestCurrencyDisplayDigits(TransactionCase):
         })
 
     def _web_digits(self):
-        return self.env['res.currency'].get_all_currencies()[
+        # 18.0: the session currencies come from ir.http.get_currencies
+        return self.env['ir.http'].get_currencies()[
             self.currency.id]['digits']
 
     def test_as_in_accounting_by_default(self):
@@ -39,3 +40,10 @@ class TestCurrencyDisplayDigits(TransactionCase):
         self.assertEqual(
             text, lang.format('%.0f', 72069901, grouping=True)
             + '\N{NO-BREAK SPACE}T')
+
+    def test_field_shown_without_developer_mode(self):
+        # Without a request, developer-mode (base.group_no_one) nodes are
+        # dropped from the arch (base/models/ir_ui_view.py, group_no_one).
+        arch = self.env['res.currency'].get_views(
+            [(False, 'form')])['views']['form']['arch']
+        self.assertIn('name="screen_amount_format"', arch)

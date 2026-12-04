@@ -12,7 +12,7 @@
       while accounting keeps computing with the currency's full precision.
     </p>
     <div>
-      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Odoo 19</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Odoo 18</span>
       <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Community &amp; Enterprise</span>
       <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Free</span>
       <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Per currency</span>
@@ -60,20 +60,20 @@
   <h2 class="text-center" style="font-size:28px;margin:32px 0 24px;color:#714B67;">See it in action</h2>
 
   <h3 style="font-size:20px;margin:0 0 6px;">One setting on the currency</h3>
-  <p style="margin:0 0 12px;color:#4b5563;">Amounts on Screen: As in accounting, or Without decimals.</p>
-  <img class="img-fluid" src="screenshot_1_currency.png" alt="Currency setting" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+  <p style="margin:0 0 12px;color:#4b5563;">Amounts on Screen: As in accounting, or Without decimals. It sits under the currency labels, so no developer mode is needed.</p>
+  <img class="img-fluid" src="screenshots/01-currency.png" alt="Currency setting" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
 
   <h3 style="font-size:20px;margin:0 0 6px;">Before</h3>
-  <p style="margin:0 0 12px;color:#4b5563;">An invoice with the currency's two decimals.</p>
-  <img class="img-fluid" src="screenshot_2_before.png" alt="Invoice with decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+  <p style="margin:0 0 12px;color:#4b5563;">An invoice in UZS with the currency's two decimals: 62,025,840.10 UZS.</p>
+  <img class="img-fluid" src="screenshots/02-before.png" alt="Invoice with decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
 
   <h3 style="font-size:20px;margin:0 0 6px;">After</h3>
-  <p style="margin:0 0 12px;color:#4b5563;">The same invoice, rounded to whole units on screen.</p>
-  <img class="img-fluid" src="screenshot_3_after.png" alt="Invoice without decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+  <p style="margin:0 0 12px;color:#4b5563;">The same invoice, rounded to whole units on screen: 62,025,840 UZS. The journal items still hold 62,025,840.10.</p>
+  <img class="img-fluid" src="screenshots/03-after.png" alt="Invoice without decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
 
   <h3 style="font-size:20px;margin:0 0 6px;">Lists and sums too</h3>
-  <p style="margin:0 0 12px;color:#4b5563;">Every amount and every total of that currency.</p>
-  <img class="img-fluid" src="screenshot_4_list.png" alt="Invoice list without decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+  <p style="margin:0 0 12px;color:#4b5563;">Every amount and every total in UZS. The USD invoices of the same list keep their cents: the setting is per currency.</p>
+  <img class="img-fluid" src="screenshots/04-list.png" alt="Invoice list without decimals" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
 
   <!-- HOW TO USE -->
   <h2 class="text-center" style="font-size:28px;margin:16px 0 24px;color:#714B67;">How to use</h2>
@@ -87,11 +87,11 @@
   <h2 class="text-center" style="font-size:28px;margin:16px 0 24px;color:#714B67;">Technical specification</h2>
   <div class="table-responsive">
     <table class="table" style="width:100%;border-collapse:collapse;font-size:15px;">
-      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;width:30%;">Odoo version</td><td style="padding:10px;">19.0, Community and Enterprise</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;width:30%;">Odoo version</td><td style="padding:10px;">18.0, Community and Enterprise</td></tr>
       <tr style="border-bottom:1px solid #e5e7eb;background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">Depends</td><td style="padding:10px;">base, web</td></tr>
       <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">What changes</td><td style="padding:10px;">How the web client displays amounts of the chosen currencies</td></tr>
       <tr style="border-bottom:1px solid #e5e7eb;background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">What does not</td><td style="padding:10px;">Stored amounts, currency rounding, journal entries, printed documents</td></tr>
-      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">Languages</td><td style="padding:10px;">English, Russian, Uzbek, German, Spanish, French, Italian, Portuguese (Brazil), Turkish, Polish, Arabic, Chinese (Simplified)</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">Languages</td><td style="padding:10px;">English, Russian, Uzbek, German, Spanish, French, Italian, Portuguese (Brazil), Turkish, Polish, Arabic, Chinese (Simplified). Odoo 18 ships without Uzbek: add the language first (Settings &rarr; Translations &rarr; Languages, developer mode)</td></tr>
       <tr style="background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">License</td><td style="padding:10px;">LGPL-3, free</td></tr>
     </table>
   </div>
